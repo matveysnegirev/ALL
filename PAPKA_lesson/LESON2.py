@@ -6,4 +6,4 @@ if(var1 > var2):
 elif (var2>var1):
     print(f"ЧИСЛО {var2} , больше, чем {var1}")
 else:   
-    print("chisla ravny")
+    print("Числа равны!")
